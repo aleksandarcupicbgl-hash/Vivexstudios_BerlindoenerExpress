@@ -1,0 +1,28 @@
+[
+ {
+  "shape": "Conversational FAQ",
+  "theme": "hedgerow",
+  "axes": "dark/high-contrast-serif/chromatic-green",
+  "hero": "Ledge",
+  "nav": "banner over a retracting bar",
+  "footer": "letter close",
+  "imagery": "user photos 2, 13 cutouts from the shop posters",
+  "photos": [],
+  "entry": "index.html",
+  "fingerprint": "faq-ledge-hedgerow",
+  "sections": [
+   "hero",
+   "grid",
+   "schedule",
+   "switcher",
+   "showcase",
+   "split",
+   "footer"
+  ],
+  "signature": "Menü board rebuilt from the poster cutouts",
+  "waived": [],
+  "prompt": "Website für Berlin Döner Express mit Speisekarte und ausgeschnittenen Bildern",
+  "date": "2026-12-17",
+  "mode": "build"
+ }
+]
