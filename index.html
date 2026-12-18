@@ -35,11 +35,11 @@
 
   <section class="hero" aria-labelledby="hero-h">
     <div class="hero__float" aria-hidden="true">
-      <img class="f f--1" src="assets/img/doener.webp" width="593" height="439" alt="Döner im Brot">
-      <img class="f f--2" src="assets/img/duerum.webp" width="439" height="433" alt="Dürüm">
+      <img class="f f--1" src="assets/img/doener.webp" width="593" height="439" alt="">
+      <img class="f f--2" src="assets/img/duerum.webp" width="439" height="433" alt="">
       <img class="f f--3" src="assets/img/falafel.webp" width="484" height="374" alt="">
-      <img class="f f--4" src="assets/img/lahmacun.webp" width="692" height="236" alt="Lahmacun mit Salat und Zitrone">
-      <img class="f f--5" src="assets/img/pizza.webp" width="651" height="367" alt="Pizza mit Salami und Oliven">
+      <img class="f f--4" src="assets/img/lahmacun.webp" width="692" height="236" alt="">
+      <img class="f f--5" src="assets/img/pizza.webp" width="651" height="367" alt="">
     </div>
     <div class="wrap hero__stack">
       <p class="kicker"><span aria-hidden="true">◂</span> Halal und täglich frisch <span aria-hidden="true">▸</span></p>
@@ -52,13 +52,18 @@
     </div>
   </section>
 
+  <div class="tick" data-loop aria-label="Döner, Dürüm, Pide, Lahmacun, Pizza, Falafel, halal und täglich frisch" role="img">
+    <div class="tick__track" aria-hidden="true"><div class="tick__row"><span>Döner</span><span class="tick__star" aria-hidden="true">✦</span><span>Dürüm</span><span class="tick__star" aria-hidden="true">✦</span><span>Pide</span><span class="tick__star" aria-hidden="true">✦</span><span>Lahmacun</span><span class="tick__star" aria-hidden="true">✦</span><span>Pizza</span><span class="tick__star" aria-hidden="true">✦</span><span>Falafel</span><span class="tick__star" aria-hidden="true">✦</span><span>Halal</span><span class="tick__star" aria-hidden="true">✦</span><span>Täglich frisch</span><span class="tick__star" aria-hidden="true">✦</span></div><div class="tick__row"><span>Döner</span><span class="tick__star" aria-hidden="true">✦</span><span>Dürüm</span><span class="tick__star" aria-hidden="true">✦</span><span>Pide</span><span class="tick__star" aria-hidden="true">✦</span><span>Lahmacun</span><span class="tick__star" aria-hidden="true">✦</span><span>Pizza</span><span class="tick__star" aria-hidden="true">✦</span><span>Falafel</span><span class="tick__star" aria-hidden="true">✦</span><span>Halal</span><span class="tick__star" aria-hidden="true">✦</span><span>Täglich frisch</span><span class="tick__star" aria-hidden="true">✦</span></div></div>
+    <button class="tick__toggle" type="button" data-loop-toggle aria-label="Laufband anhalten">Pause</button>
+  </div>
+
   <section class="sec" id="menues" aria-labelledby="menues-h">
     <div class="wrap opener">
       <p class="kicker"><span aria-hidden="true">◂</span> Mit Getränk und Pommes <span aria-hidden="true">▸</span></p>
       <h2 id="menues-h" class="display display--lg">Menüs</h2>
     </div>
     <ol class="rail" tabindex="0" aria-label="Menüs, seitlich scrollbar">
-<li class="mcard">
+<li class="mcard" data-reveal>
 <span class="mcard__no" aria-hidden="true">1</span>
 <figure class="mcard__pic"><img src="assets/img/doener.webp" width="593" height="439" alt="Döner Menü" loading="lazy"></figure>
 <div class="mcard__body">
@@ -67,7 +72,7 @@
 <p class="mcard__price" aria-label="10,50 Euro">10<sup>,50</sup></p>
 </div>
 </li>
-<li class="mcard">
+<li class="mcard" data-reveal>
 <span class="mcard__no" aria-hidden="true">2</span>
 <figure class="mcard__pic"><img src="assets/img/duerum.webp" width="439" height="433" alt="Dürüm Menü" loading="lazy"></figure>
 <div class="mcard__body">
@@ -76,7 +81,7 @@
 <p class="mcard__price" aria-label="11,50 Euro">11<sup>,50</sup></p>
 </div>
 </li>
-<li class="mcard">
+<li class="mcard" data-reveal>
 <span class="mcard__no" aria-hidden="true">3</span>
 <figure class="mcard__pic"><img src="assets/img/planted.webp" width="440" height="340" alt="Planted Menü" loading="lazy"></figure>
 <div class="mcard__body">
@@ -85,7 +90,7 @@
 <p class="mcard__price" aria-label="12,50 Euro">12<sup>,50</sup></p>
 </div>
 </li>
-<li class="mcard">
+<li class="mcard" data-reveal>
 <span class="mcard__no" aria-hidden="true">4</span>
 <figure class="mcard__pic"><img src="assets/img/falafel.webp" width="484" height="374" alt="Falafel Menü" loading="lazy"></figure>
 <div class="mcard__body">
@@ -94,7 +99,7 @@
 <p class="mcard__price" aria-label="10,50 Euro">10<sup>,50</sup></p>
 </div>
 </li>
-<li class="mcard">
+<li class="mcard" data-reveal>
 <span class="mcard__no" aria-hidden="true">5</span>
 <figure class="mcard__pic"><img src="assets/img/lahmacun.webp" width="692" height="236" alt="Lahmacun Menü" loading="lazy"></figure>
 <div class="mcard__body">
@@ -103,7 +108,7 @@
 <p class="mcard__price" aria-label="12,00 Euro">12<sup>,00</sup></p>
 </div>
 </li>
-<li class="mcard">
+<li class="mcard" data-reveal>
 <span class="mcard__no" aria-hidden="true">6</span>
 <figure class="mcard__pic"><img src="assets/img/menu-pizza.webp" width="915" height="463" alt="Pizza Menü" loading="lazy"></figure>
 <div class="mcard__body">
@@ -113,10 +118,14 @@
 </div>
 </li>
     </ol>
+    <div class="wrap rail-nav">
+      <button class="rail-btn" type="button" data-rail="-1" aria-label="Vorheriges Menü"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m15 6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="rail-btn" type="button" data-rail="1" aria-label="Nächstes Menü"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
   </section>
 
   <section class="sec wrap" id="woche" aria-labelledby="woche-h">
-    <div class="feature">
+    <div class="feature" data-reveal>
       <div class="feature__head">
         <p class="kicker"><span aria-hidden="true">◂</span> Montag bis Freitag <span aria-hidden="true">▸</span></p>
         <h2 id="woche-h" class="display display--md">Tages&shy;gerichte</h2>
@@ -146,7 +155,7 @@
         <button role="tab" id="t-nuggets" aria-controls="p-nuggets" aria-selected="false" tabindex="-1">Nuggets & Salat</button>
         <button role="tab" id="t-dessert" aria-controls="p-dessert" aria-selected="false" tabindex="-1">Dessert & Getränke</button>
       </div>
-      <div class="menucard">
+      <div class="menucard" data-reveal>
 <div class="panel" role="tabpanel" id="p-spiess" aria-labelledby="t-spiess">
 <figure class="panel__pic"><img src="assets/img/doener.webp" width="593" height="439" alt="Döner im Brot" loading="lazy"><img src="assets/img/duerum.webp" width="439" height="433" alt="Dürüm" loading="lazy"></figure>
 <div class="panel__list">
@@ -278,11 +287,11 @@
       <h2 id="frisch-h" class="display display--lg"><span>Täglich</span><span class="aside">(frisch gebacken)</span></h2>
     </div>
     <div class="fresh">
-      <figure class="fresh__pic"><img src="assets/img/laden-theke.webp" width="1536" height="2048" alt="Die Theke von Berlin Döner Express mit Kalb- und Hähnchenspieß, Salatauslage und den Menütafeln darüber" loading="lazy"></figure>
+      <figure class="fresh__pic" data-reveal><img src="assets/img/laden-theke.webp" width="1536" height="2048" alt="Die Theke von Berlin Döner Express mit Kalb- und Hähnchenspieß, Salatauslage und den Menütafeln darüber" loading="lazy"></figure>
       <ul class="fresh__facts">
-        <li><h3>Eigenes Brot</h3><p>Wir backen unser Brot täglich frisch, nach eigenem Rezept.</p></li>
-        <li><h3>Halal</h3><p>Hähnchen und Kalb kommen halal auf den Spieß.</p></li>
-        <li><h3>Auch ohne Fleisch</h3><p>Planted, Falafel und Hellim im Brot, als Dürüm, Box oder Teller.</p></li>
+        <li data-reveal><h3>Eigenes Brot</h3><p>Wir backen unser Brot täglich frisch, nach eigenem Rezept.</p></li>
+        <li data-reveal><h3>Halal</h3><p>Hähnchen und Kalb kommen halal auf den Spieß.</p></li>
+        <li data-reveal><h3>Auch ohne Fleisch</h3><p>Planted, Falafel und Hellim im Brot, als Dürüm, Box oder Teller.</p></li>
       </ul>
     </div>
   </section>
@@ -304,7 +313,7 @@
           <a class="btn btn--ghost" href="#besuch"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Route planen</a>
         </div>
       </div>
-      <figure class="visit__pic"><img src="assets/img/laden-aussen.webp" srcset="assets/img/laden-aussen-768.webp 768w, assets/img/laden-aussen.webp 1536w" sizes="(min-width: 60rem) 40vw, 100vw" width="1536" height="2048" alt="Der Laden von außen: Schild Berlin Döner Express, rote Markise und Tische auf dem Gehweg" loading="lazy"></figure>
+      <figure class="visit__pic" data-reveal><img src="assets/img/laden-aussen.webp" srcset="assets/img/laden-aussen-768.webp 768w, assets/img/laden-aussen.webp 1536w" sizes="(min-width: 60rem) 40vw, 100vw" width="1536" height="2048" alt="Der Laden von außen: Schild Berlin Döner Express, rote Markise und Tische auf dem Gehweg" loading="lazy"></figure>
     </div>
   </section>
 
@@ -312,7 +321,7 @@
 
 <footer class="foot">
   <div class="wrap">
-    <img class="foot__logo" src="assets/logo/berlin-doener-express.svg" width="1474" height="273" alt="Berlin Döner Express" loading="lazy">
+    <img data-reveal class="foot__logo" src="assets/logo/berlin-doener-express.svg" width="1474" height="273" alt="Berlin Döner Express" loading="lazy">
     <p class="foot__line">Bis gleich, und bring Hunger mit.</p>
     <div class="foot__legal">
       <p>Berlin Döner Express</p>
@@ -350,6 +359,78 @@
     });
   });
   show(tabs[0]);
+})();
+</script>
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root = document.documentElement;
+
+  // Display heads: wrap each line so it can rise out of a mask
+  document.querySelectorAll('.display').forEach((h) => {
+    const parts = h.querySelectorAll(':scope > span');
+    const lines = parts.length ? [...parts] : [h];
+    if (!parts.length) { const t = h.innerHTML; h.innerHTML = `<span>${t}</span>`; lines.splice(0, 1, h.firstElementChild); }
+    lines.forEach((ln, i) => { ln.classList.add('line'); ln.style.setProperty('--i', i); ln.innerHTML = `<span class="line__in">${ln.innerHTML}</span>`; });
+    h.setAttribute('data-split', '');
+  });
+
+  // Stagger groups
+  document.querySelectorAll('.rail, .fresh__facts').forEach((g) => g.querySelectorAll('[data-reveal]').forEach((el, i) => el.style.setProperty('--i', i)));
+  document.querySelectorAll('.week li, .visit dl > div, .items li').forEach((el) => el.setAttribute('data-reveal', 'row'));
+  document.querySelectorAll('.week, .visit dl, .items').forEach((g) => g.querySelectorAll('[data-reveal]').forEach((el, i) => el.style.setProperty('--i', i)));
+
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (!e.isIntersecting) return; const el = e.target; el.classList.add('is-in'); io.unobserve(el); if (el.hasAttribute('data-reveal')) setTimeout(() => el.removeAttribute('data-reveal'), 1600); }), { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-reveal], [data-split], .kicker').forEach((el) => io.observe(el));
+  requestAnimationFrame(() => root.classList.add('is-loaded'));
+
+  if (reduce) return;
+
+  // Hero food: drift with scroll and with the pointer
+  const hero = document.querySelector('.hero');
+  const floats = [...document.querySelectorAll('.f')];
+  const depth = [0.35, 0.5, 0.25, 0.42, -0.2];
+  let mx = 0, my = 0, ticking = false;
+  const paint = () => {
+    ticking = false;
+    const y = Math.min(window.scrollY, hero.offsetHeight);
+    floats.forEach((f, i) => {
+      const d = depth[i] || 0.3;
+      f.style.setProperty('--py', `${(-y * d + my * 18 * d).toFixed(1)}px`);
+      f.style.setProperty('--px', `${(mx * 24 * d).toFixed(1)}px`);
+      f.style.setProperty('--pr', `${(y * 0.03 * (i % 2 ? 1 : -1)).toFixed(2)}deg`);
+    });
+  };
+  const ask = () => { if (!ticking) { ticking = true; requestAnimationFrame(paint); } };
+  window.addEventListener('scroll', ask, { passive: true });
+  hero.addEventListener('pointermove', (e) => { const r = hero.getBoundingClientRect(); mx = (e.clientX - r.left) / r.width - 0.5; my = (e.clientY - r.top) / r.height - 0.5; ask(); });
+  hero.addEventListener('pointerleave', () => { mx = 0; my = 0; ask(); });
+
+  // Menü rail: arrows and drag
+  const rail = document.querySelector('.rail');
+  document.querySelectorAll('[data-rail]').forEach((b) => b.addEventListener('click', () => {
+    const card = rail.querySelector('.mcard');
+    rail.scrollBy({ left: (card.offsetWidth + 20) * Number(b.dataset.rail), behavior: 'smooth' });
+  }));
+  let down = false, sx = 0, sl = 0, moved = false;
+  rail.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse') return; down = true; moved = false; sx = e.clientX; sl = rail.scrollLeft; rail.classList.add('is-drag'); });
+  window.addEventListener('pointermove', (e) => { if (!down) return; const dx = e.clientX - sx; if (Math.abs(dx) > 4) moved = true; rail.scrollLeft = sl - dx; });
+  window.addEventListener('pointerup', () => { if (!down) return; down = false; rail.classList.remove('is-drag'); });
+  rail.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
+
+  // Ticker: runs while visible, pauses on hover, focus and its button
+  document.querySelectorAll('[data-loop]').forEach((el) => {
+    const btn = el.querySelector('[data-loop-toggle]');
+    const st = { seen: false, hover: false, focus: false, held: false };
+    const sync = () => {
+      el.classList.toggle('is-running', st.seen && !st.hover && !st.focus && !st.held);
+      btn.textContent = st.held ? 'Weiter' : 'Pause';
+      btn.setAttribute('aria-label', st.held ? 'Laufband fortsetzen' : 'Laufband anhalten');
+    };
+    btn.addEventListener('click', () => { st.held = !st.held; sync(); });
+    [['pointerenter', 'hover', true], ['pointerleave', 'hover', false], ['focusin', 'focus', true], ['focusout', 'focus', false]].forEach(([t, k, v]) => el.addEventListener(t, () => { st[k] = v; sync(); }));
+    new IntersectionObserver(([e]) => { st.seen = e.isIntersecting; sync(); }).observe(el);
+  });
 })();
 </script>
 </body>

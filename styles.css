@@ -101,12 +101,12 @@ button { font: inherit; }
 .hero__stack { position: relative; z-index: 2; display: grid; justify-items: center; gap: var(--spacing-24); text-align: center; }
 .hero__lead { max-width: 30ch; font-size: var(--text-subheading); line-height: 1.25; color: var(--color-blush-highlight); }
 .hero__float { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
-.f { position: absolute; height: auto; }
-.f--1 { width: clamp(170px, 21vw, 340px); left: -4%; top: 6%; transform: rotate(-12deg); }
-.f--2 { width: clamp(150px, 19vw, 300px); right: -2%; top: 4%; transform: rotate(14deg); }
-.f--3 { width: clamp(150px, 18vw, 290px); left: 2%; bottom: 3%; transform: rotate(8deg); }
-.f--4 { width: clamp(200px, 25vw, 400px); right: -4%; bottom: 6%; transform: rotate(-9deg); }
-.f--5 { width: clamp(130px, 14vw, 230px); left: 50%; bottom: -8%; transform: translateX(-50%) rotate(-4deg); }
+.f { position: absolute; height: auto; rotate: calc(var(--r, 0deg) + var(--pr, 0deg)); translate: calc(var(--bx, 0px) + var(--px, 0px)) var(--py, 0px); will-change: translate, rotate; }
+.f--1 { width: clamp(170px, 21vw, 340px); left: -4%; top: 6%; --r: -12deg; --d: 0ms; }
+.f--2 { width: clamp(150px, 19vw, 300px); right: -2%; top: 4%; --r: 14deg; --d: 90ms; }
+.f--3 { width: clamp(150px, 18vw, 290px); left: 2%; bottom: 3%; --r: 8deg; --d: 180ms; }
+.f--4 { width: clamp(200px, 25vw, 400px); right: -4%; bottom: 6%; --r: -9deg; --d: 120ms; }
+.f--5 { width: clamp(130px, 14vw, 230px); left: 50%; bottom: -8%; --bx: -50%; --r: -4deg; --d: 240ms; }
 
 /* ---------- Sections ---------- */
 .sec { padding-top: var(--spacing-148); }
@@ -238,6 +238,98 @@ html:not(.js) .panel + .panel { margin-top: var(--spacing-80); }
   .visit dl div { grid-template-columns: minmax(0, 1fr); gap: var(--spacing-4); }
   .visit__pic, .fresh__pic { border-radius: var(--radius-cards); }
 }
+
+/* ================= Motion ================= */
+/* Hero load: food flies in, the head rises line by line, the rest follows */
+@keyframes fly-in { from { opacity: 0; scale: 0.4; } 60% { opacity: 1; } to { opacity: 1; scale: 1; } }
+@keyframes rise { from { transform: translateY(110%); } to { transform: none; } }
+@keyframes fade-up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes arrow-l { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: none; } }
+@keyframes arrow-r { from { opacity: 0; transform: translateX(14px); } to { opacity: 1; transform: none; } }
+@keyframes pop { 0% { transform: scale(0.6) rotate(-8deg); opacity: 0; } 70% { transform: scale(1.08) rotate(2deg); opacity: 1; } 100% { transform: none; opacity: 1; } }
+@keyframes ticker { to { transform: translateX(-50%); } }
+@keyframes panel-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes pic-in { from { opacity: 0; transform: scale(0.85) rotate(-6deg); } to { opacity: 1; transform: none; } }
+
+.js .f { opacity: 0; }
+.js.is-loaded .f { animation: fly-in 900ms cubic-bezier(0.34, 1.4, 0.5, 1) both; animation-delay: calc(250ms + var(--d, 0ms)); }
+
+.display .line { display: block; clip-path: inset(-0.4em -0.2em 0 -0.2em); }
+.display .line__in { display: block; }
+.js [data-split] .line__in { transform: translateY(110%); }
+.js [data-split].is-in .line__in { animation: rise 800ms var(--ease) both; animation-delay: calc(var(--i, 0) * 110ms); }
+
+.js .kicker > span, .js .kicker { opacity: 0; }
+.js .kicker.is-in { opacity: 1; transition: opacity 400ms var(--ease); }
+.js .kicker.is-in > span:first-child { animation: arrow-l 600ms var(--ease) 150ms both; }
+.js .kicker.is-in > span:last-child { animation: arrow-r 600ms var(--ease) 150ms both; }
+
+.js .hero__lead, .js .hero .actions { opacity: 0; }
+.js.is-loaded .hero__lead { animation: fade-up 700ms var(--ease) 450ms both; }
+.js.is-loaded .hero .actions { animation: fade-up 700ms var(--ease) 580ms both; }
+
+/* Scroll reveals */
+.js [data-reveal] { opacity: 0; transform: translateY(28px); }
+.js [data-reveal].is-in { opacity: 1; transform: none; transition: opacity 700ms var(--ease), transform 700ms var(--ease); transition-delay: calc(var(--i, 0) * 80ms); }
+.js [data-reveal="row"] { transform: translateX(-16px); }
+.js [data-reveal="row"].is-in { transition-delay: calc(var(--i, 0) * 50ms); }
+.js .mcard.is-in .mcard__price { animation: pop 600ms cubic-bezier(0.34, 1.56, 0.64, 1) backwards; animation-delay: calc(300ms + var(--i, 0) * 80ms); }
+.js .week li.is-in .today { animation: pop 600ms cubic-bezier(0.34, 1.56, 0.64, 1) 500ms backwards; }
+
+/* Buttons: the caret nudges, the pin hops */
+.btn .ico { transition: transform var(--dur) var(--ease); }
+.btn:hover .ico:last-child:not(:first-child) { transform: translateX(4px); }
+.btn--ghost:hover .ico:first-child { transform: translateY(-3px); }
+.nav__links a { position: relative; }
+
+/* Menü cards: lift, the food turns, the tag tilts */
+.mcard { transition: transform 350ms var(--ease), border-color 350ms var(--ease), opacity 700ms var(--ease); }
+.mcard__pic img { transition: transform 500ms var(--ease); }
+.mcard__price { transition: transform 350ms var(--ease); }
+.mcard__no { transition: transform 350ms var(--ease); }
+.mcard:hover { transform: translateY(-8px); border-color: var(--color-impossible-red); }
+.mcard:hover .mcard__pic img { transform: scale(1.1) rotate(-5deg); }
+.mcard:hover .mcard__price { transform: rotate(-6deg) scale(1.06); }
+.mcard:hover .mcard__no { transform: translateY(-4px) rotate(-6deg); }
+.rail { cursor: grab; }
+.rail.is-drag { cursor: grabbing; scroll-snap-type: none; user-select: none; }
+.rail.is-drag img { pointer-events: none; }
+.rail-nav { display: flex; justify-content: flex-end; gap: var(--spacing-8); margin-top: var(--spacing-8); }
+.rail-btn { display: grid; place-items: center; width: 48px; height: 48px; border: 1px solid var(--color-bone-white); border-radius: 50%; background: transparent; color: var(--color-bone-white); cursor: pointer; transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease), transform 100ms var(--ease); }
+.rail-btn:hover { background: var(--color-impossible-red); border-color: var(--color-impossible-red); }
+.rail-btn:active { transform: scale(0.94); }
+html:not(.js) .rail-nav { display: none; }
+
+/* Speisekarte: the panel and its food come in on every tab change */
+.js .panel:not([hidden]) .panel__list { animation: panel-in 450ms var(--ease) both; }
+.js .panel:not([hidden]) .panel__pic img { animation: pic-in 600ms cubic-bezier(0.34, 1.4, 0.5, 1) both; }
+.js .panel:not([hidden]) .panel__pic img + img { animation-delay: 100ms; }
+.pills button { transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease), border-color var(--dur) var(--ease), transform 150ms var(--ease); }
+.pills button:hover { transform: translateY(-2px); }
+.items li { transition: background-color var(--dur) var(--ease); }
+.items li:hover { background: color-mix(in srgb, var(--color-velvet-wine) 45%, transparent); }
+
+/* Fotos: a slow zoom on hover */
+.fresh__pic img, .visit__pic img { transition: transform 900ms var(--ease); }
+.fresh__pic:hover img, .visit__pic:hover img { transform: scale(1.04); }
+.fresh__facts li { transition: transform 350ms var(--ease), border-color 350ms var(--ease), opacity 700ms var(--ease); }
+.fresh__facts li:hover { transform: translateX(-6px); border-color: var(--color-impossible-red); }
+
+/* Ticker: a red strip of what's on the spit */
+.tick { position: relative; overflow: hidden; background: var(--color-impossible-red); border-block: 1px solid var(--color-butcher-black); rotate: -1.5deg; margin-block: var(--spacing-40) 0; width: 104%; margin-left: -2%; }
+.tick__track { display: flex; width: max-content; animation: ticker 28s linear infinite; animation-play-state: paused; }
+.tick.is-running .tick__track { animation-play-state: running; }
+.tick__row { display: flex; align-items: center; gap: var(--spacing-24); padding: var(--spacing-12) var(--spacing-12); font: 400 clamp(32px, 4vw, 56px)/1 var(--font-display); letter-spacing: var(--tracking-display); text-transform: uppercase; color: var(--color-bone-white); white-space: nowrap; }
+.tick__star { color: var(--color-velvet-wine); font-size: 0.6em; }
+.tick__toggle { position: absolute; right: calc(2% + var(--spacing-16)); top: 50%; translate: 0 -50%; min-height: 32px; padding: 6px 12px; border: 1px solid var(--color-bone-white); border-radius: var(--radius-buttons); background: var(--color-butcher-black); color: var(--color-bone-white); font: 500 var(--text-caption)/1 var(--font-ui); letter-spacing: var(--tracking-ui); text-transform: uppercase; cursor: pointer; }
+.tick__toggle:hover { background: var(--color-bone-white); color: var(--color-butcher-black); }
+html:not(.js) .tick__track { animation: none; }
+html:not(.js) .tick__toggle { display: none; }
+
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .js .f, .js [data-reveal], .js .kicker, .js .kicker > span, .js .hero__lead, .js .hero .actions { opacity: 1; transform: none; }
+  .js [data-split] .line__in { transform: none; }
+  .tick__toggle { display: none; }
+  .mcard:hover, .mcard:hover .mcard__pic img, .mcard:hover .mcard__price, .fresh__pic:hover img, .visit__pic:hover img { transform: none; }
 }
