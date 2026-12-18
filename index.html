@@ -7,7 +7,7 @@
 <meta name="description" content="Berlin Döner Express: Hähnchen und Kalb vom Drehspieß, Brot täglich frisch gebacken, halal. Menüs ab 10,50 €, Tagesgerichte Montag bis Freitag.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Caveat:wght@500;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -22,7 +22,7 @@
 
 <header class="bar" id="bar">
   <div class="container">
-    <a class="wordmark" href="#main" aria-label="Berlin Döner Express, zum Anfang">Berlin Döner <span>Express</span></a>
+    <a class="logo" href="#main"><img src="assets/logo/berlin-doener-express-transparent.svg" width="1474" height="273" alt="Berlin Döner Express, zum Anfang"></a>
     <nav aria-label="Hauptnavigation">
       <ul>
         <li><a href="#menues">Menüs</a></li>
@@ -38,7 +38,7 @@
 
   <section class="hero container" aria-labelledby="hero-h">
     <figure class="hero__field">
-      <figcaption><b>10,50 €</b><span>Döner Menü mit Pommes und Getränk</span></figcaption>
+      <figcaption><span><b>Döner Menü</b><br>+ 1 Getränk + Pommes</span><span class="tag" aria-label="10,50 Euro">10<sup>,50</sup></span></figcaption>
       <img src="assets/img/doener.webp" width="593" height="439" alt="Döner im frisch gebackenen Brot mit Kalbfleisch, Salat, Tomaten und Soße" fetchpriority="high">
     </figure>
     <div class="hero__base">
@@ -60,28 +60,34 @@
     </div>
     <ol class="board">
       <li>
+        <div class="board__top"><span class="board__no">1</span><p class="board__name">Döner<small>Menü</small></p></div>
         <figure class="board__pic"><img src="assets/img/doener.webp" width="593" height="439" alt="Döner im Brot" loading="lazy"></figure>
-        <div class="board__row"><p class="board__name">Döner <small>Menü 1, mit Getränk und Pommes</small></p><span class="price">10<sup>,50</sup></span></div>
+        <div class="board__row"><p>+ 1 Getränk<br>+ Pommes</p><span class="tag" aria-label="10,50 Euro">10<sup>,50</sup></span></div>
       </li>
       <li>
+        <div class="board__top"><span class="board__no">2</span><p class="board__name">Dürüm<small>Menü</small></p></div>
         <figure class="board__pic"><img src="assets/img/duerum.webp" width="439" height="433" alt="Dürüm, im Fladen gerollt" loading="lazy"></figure>
-        <div class="board__row"><p class="board__name">Dürüm <small>Menü 2, mit Getränk und Pommes</small></p><span class="price">11<sup>,50</sup></span></div>
+        <div class="board__row"><p>+ 1 Getränk<br>+ Pommes</p><span class="tag" aria-label="11,50 Euro">11<sup>,50</sup></span></div>
       </li>
       <li>
+        <div class="board__top"><span class="board__no">3</span><p class="board__name">Planted<small>Menü</small></p></div>
         <figure class="board__pic"><img src="assets/img/planted.webp" width="440" height="340" alt="Planted Döner im Brot mit Rotkohl und Feta" loading="lazy"></figure>
-        <div class="board__row"><p class="board__name">Planted <small>Menü 3, mit Getränk und Pommes</small></p><span class="price">12<sup>,50</sup></span></div>
+        <div class="board__row"><p>+ 1 Getränk<br>+ Pommes</p><span class="tag" aria-label="12,50 Euro">12<sup>,50</sup></span></div>
       </li>
       <li>
+        <div class="board__top"><span class="board__no">4</span><p class="board__name">Falafel<small>Menü</small></p></div>
         <figure class="board__pic"><img src="assets/img/falafel.webp" width="484" height="374" alt="Falafel im Brot mit Soße und Tomaten" loading="lazy"></figure>
-        <div class="board__row"><p class="board__name">Falafel <small>Menü 4, mit Getränk und Pommes</small></p><span class="price">10<sup>,50</sup></span></div>
+        <div class="board__row"><p>+ 1 Getränk<br>+ Pommes</p><span class="tag" aria-label="10,50 Euro">10<sup>,50</sup></span></div>
       </li>
       <li>
+        <div class="board__top"><span class="board__no">5</span><p class="board__name">Lahmacun<small>Menü</small></p></div>
         <figure class="board__pic"><img src="assets/img/lahmacun.webp" width="692" height="236" alt="Lahmacun mit Zwiebeln, Petersilie und Zitrone" loading="lazy"></figure>
-        <div class="board__row"><p class="board__name">Lahmacun <small>Menü 5, mit Getränk und Pommes</small></p><span class="price">12<sup>,00</sup></span></div>
+        <div class="board__row"><p>+ 1 Getränk<br>+ Pommes</p><span class="tag" aria-label="12,00 Euro">12<sup>,00</sup></span></div>
       </li>
       <li>
+        <div class="board__top"><span class="board__no">6</span><p class="board__name">Pizza<small>Menü</small></p></div>
         <figure class="board__pic"><img src="assets/img/menu-pizza.webp" width="915" height="463" alt="Pizza mit einem Beilagensalat" loading="lazy"></figure>
-        <div class="board__row"><p class="board__name">Pizza <small>Menü 6, mit Getränk und Salat</small></p><span class="price">13<sup>,00</sup></span></div>
+        <div class="board__row"><p>+ 1 Getränk<br>+ Salat</p><span class="tag" aria-label="13,00 Euro">13<sup>,00</sup></span></div>
       </li>
     </ol>
   </section>
@@ -109,6 +115,7 @@
         <p>Alles, was an der Wand hängt, mit den Nummern von der Tafel.</p>
       </div>
 
+      <div class="chalkboard">
       <div class="tabs" role="tablist" aria-label="Speisekarte">
         <button role="tab" id="t-spiess" aria-controls="p-spiess" aria-selected="true">Drehspieß</button>
         <button role="tab" id="t-vegan" aria-controls="p-vegan" aria-selected="false" tabindex="-1">Vegan</button>
@@ -123,20 +130,20 @@
         <div>
           <h3>Hähnchen Drehspieß</h3>
           <ul class="items">
-            <li><span class="no">1</span><span class="name">Drehspieß Sandwich<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="eur">7,50</span></li>
-            <li><span class="no">2</span><span class="name">Drehspieß Dürüm<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="eur">8,50</span></li>
-            <li><span class="no">3</span><span class="name">Drehspieß Box<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="eur">8,50</span></li>
-            <li><span class="no">4</span><span class="name">Drehspieß Teller<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="eur">11,50</span></li>
-            <li><span class="no">5</span><span class="name">Schüler Drehspieß<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="eur">5,00</span></li>
+            <li><span class="no">1</span><span class="name">Drehspieß Sandwich<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">7,50</span></li>
+            <li><span class="no">2</span><span class="name">Drehspieß Dürüm<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">8,50</span></li>
+            <li><span class="no">3</span><span class="name">Drehspieß Box<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">8,50</span></li>
+            <li><span class="no">4</span><span class="name">Drehspieß Teller<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">11,50</span></li>
+            <li><span class="no">5</span><span class="name">Schüler Drehspieß<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">5,00</span></li>
           </ul>
           <h3>Kalb Drehspieß</h3>
           <ul class="items">
-            <li><span class="no">10</span><span class="name">Drehspieß Sandwich<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="eur">8,50</span></li>
-            <li><span class="no">11</span><span class="name">Döner Dürüm<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="eur">9,50</span></li>
-            <li><span class="no">12</span><span class="name">Döner Box<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="eur">9,50</span></li>
-            <li><span class="no">13</span><span class="name">Döner Teller<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="eur">12,50</span></li>
-            <li><span class="no"></span><span class="name">Extra Käse oder Jalapeños</span><span class="eur">1,00</span></li>
-            <li><span class="no"></span><span class="name">Extra Fleisch</span><span class="eur">2,00</span></li>
+            <li><span class="no">10</span><span class="name">Drehspieß Sandwich<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">8,50</span></li>
+            <li><span class="no">11</span><span class="name">Döner Dürüm<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">9,50</span></li>
+            <li><span class="no">12</span><span class="name">Döner Box<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">9,50</span></li>
+            <li><span class="no">13</span><span class="name">Döner Teller<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">12,50</span></li>
+            <li><span class="no"></span><span class="name">Extra Käse oder Jalapeños</span><span class="dots" aria-hidden="true"></span><span class="eur">1,00</span></li>
+            <li><span class="no"></span><span class="name">Extra Fleisch</span><span class="dots" aria-hidden="true"></span><span class="eur">2,00</span></li>
           </ul>
         </div>
       </div>
@@ -146,16 +153,16 @@
         <div>
           <h3>Hellim, Planted und Falafel</h3>
           <ul class="items">
-            <li><span class="no">18</span><span class="name">Hellim Schnittkäse Sandwich<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">7,50</span></li>
-            <li><span class="no">19</span><span class="name">Hellim Schnittkäse Dürüm<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">8,50</span></li>
-            <li><span class="no">20</span><span class="name">Planted Sandwich<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">8,00</span></li>
-            <li><span class="no">21</span><span class="name">Planted Dürüm<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">9,00</span></li>
-            <li><span class="no">22</span><span class="name">Planted Box<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">9,00</span></li>
-            <li><span class="no">23</span><span class="name">Planted Teller<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">12,50</span></li>
-            <li><span class="no">24</span><span class="name">Falafel Sandwich<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">7,50</span></li>
-            <li><span class="no">25</span><span class="name">Falafel Dürüm<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">8,50</span></li>
-            <li><span class="no">26</span><span class="name">Falafel Box</span><span class="eur">8,50</span></li>
-            <li><span class="no">27</span><span class="name">Falafel Teller<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">11,50</span></li>
+            <li><span class="no">18</span><span class="name">Hellim Schnittkäse Sandwich<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">7,50</span></li>
+            <li><span class="no">19</span><span class="name">Hellim Schnittkäse Dürüm<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">8,50</span></li>
+            <li><span class="no">20</span><span class="name">Planted Sandwich<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">8,00</span></li>
+            <li><span class="no">21</span><span class="name">Planted Dürüm<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">9,00</span></li>
+            <li><span class="no">22</span><span class="name">Planted Box<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">9,00</span></li>
+            <li><span class="no">23</span><span class="name">Planted Teller<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">12,50</span></li>
+            <li><span class="no">24</span><span class="name">Falafel Sandwich<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">7,50</span></li>
+            <li><span class="no">25</span><span class="name">Falafel Dürüm<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">8,50</span></li>
+            <li><span class="no">26</span><span class="name">Falafel Box</span><span class="dots" aria-hidden="true"></span><span class="eur">8,50</span></li>
+            <li><span class="no">27</span><span class="name">Falafel Teller<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">11,50</span></li>
           </ul>
         </div>
       </div>
@@ -165,17 +172,17 @@
         <div>
           <h3>Pide</h3>
           <ul class="items">
-            <li><span class="no">32</span><span class="name">Pide mit Käse<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">7,50</span></li>
-            <li><span class="no">33</span><span class="name">Pide mit Hackfleisch<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">8,50</span></li>
-            <li><span class="no">34</span><span class="name">Pide mit Sucuk</span><span class="eur">8,50</span></li>
-            <li><span class="no">35</span><span class="name">Pide mit Drehspieß</span><span class="eur">8,50</span></li>
-            <li><span class="no">36</span><span class="name">Pide mit Gemüse<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">8,00</span></li>
+            <li><span class="no">32</span><span class="name">Pide mit Käse<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">7,50</span></li>
+            <li><span class="no">33</span><span class="name">Pide mit Hackfleisch<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">8,50</span></li>
+            <li><span class="no">34</span><span class="name">Pide mit Sucuk</span><span class="dots" aria-hidden="true"></span><span class="eur">8,50</span></li>
+            <li><span class="no">35</span><span class="name">Pide mit Drehspieß</span><span class="dots" aria-hidden="true"></span><span class="eur">8,50</span></li>
+            <li><span class="no">36</span><span class="name">Pide mit Gemüse<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">8,00</span></li>
           </ul>
           <h3>Lahmacun</h3>
           <ul class="items">
-            <li><span class="no">41</span><span class="name">Lahmacun ohne alles<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">6,50</span></li>
-            <li><span class="no">42</span><span class="name">Lahmacun mit Salat<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">7,50</span></li>
-            <li><span class="no">43</span><span class="name">Lahmacun mit Fleisch und Salat<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="eur">9,00</span></li>
+            <li><span class="no">41</span><span class="name">Lahmacun ohne alles<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">6,50</span></li>
+            <li><span class="no">42</span><span class="name">Lahmacun mit Salat<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">7,50</span></li>
+            <li><span class="no">43</span><span class="name">Lahmacun mit Fleisch und Salat<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">9,00</span></li>
           </ul>
         </div>
       </div>
@@ -185,15 +192,15 @@
         <div>
           <h3>Pizza</h3>
           <ul class="items">
-            <li><span class="no">48</span><span class="name">Pizza Margherita<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">9,90</span></li>
-            <li><span class="no">49</span><span class="name">Pizza Salami<abbr title="Zusatzstoffe 1, 2, 3, 4; Allergene A, G">1,2,3,4 A,G</abbr></span><span class="eur">9,90</span></li>
-            <li><span class="no">50</span><span class="name">Pizza Sucuk<abbr title="Zusatzstoffe 1, 2, 3, 4; Allergene A, G">1,2,3,4 A,G</abbr></span><span class="eur">9,90</span></li>
-            <li><span class="no">51</span><span class="name">Pizza Tonno<abbr title="Allergene A, D, G">A,D,G</abbr></span><span class="eur">9,90</span></li>
-            <li><span class="no">52</span><span class="name">Pizza Veggie<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">9,90</span></li>
-            <li><span class="no">53</span><span class="name">Pizza Drehspieß<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="eur">10,90</span></li>
-            <li><span class="no">54</span><span class="name">Pizzaschnitte<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">4,90</span></li>
-            <li><span class="no"></span><span class="name">Extra Käse oder Jalapeños</span><span class="eur">1,00</span></li>
-            <li><span class="no"></span><span class="name">Extra Fleisch</span><span class="eur">2,00</span></li>
+            <li><span class="no">48</span><span class="name">Pizza Margherita<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">9,90</span></li>
+            <li><span class="no">49</span><span class="name">Pizza Salami<abbr title="Zusatzstoffe 1, 2, 3, 4; Allergene A, G">1,2,3,4 A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">9,90</span></li>
+            <li><span class="no">50</span><span class="name">Pizza Sucuk<abbr title="Zusatzstoffe 1, 2, 3, 4; Allergene A, G">1,2,3,4 A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">9,90</span></li>
+            <li><span class="no">51</span><span class="name">Pizza Tonno<abbr title="Allergene A, D, G">A,D,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">9,90</span></li>
+            <li><span class="no">52</span><span class="name">Pizza Veggie<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">9,90</span></li>
+            <li><span class="no">53</span><span class="name">Pizza Drehspieß<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">10,90</span></li>
+            <li><span class="no">54</span><span class="name">Pizzaschnitte<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">4,90</span></li>
+            <li><span class="no"></span><span class="name">Extra Käse oder Jalapeños</span><span class="dots" aria-hidden="true"></span><span class="eur">1,00</span></li>
+            <li><span class="no"></span><span class="name">Extra Fleisch</span><span class="dots" aria-hidden="true"></span><span class="eur">2,00</span></li>
           </ul>
         </div>
       </div>
@@ -203,18 +210,18 @@
         <div>
           <h3>Chicken Nuggets und Pommes</h3>
           <ul class="items">
-            <li><span class="no">59</span><span class="name">Chicken Nuggets 6er<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">5,50</span></li>
-            <li><span class="no">60</span><span class="name">Chicken Nuggets 6er und Pommes<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">7,50</span></li>
-            <li><span class="no">61</span><span class="name">Chicken Nuggets 12er<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">8,50</span></li>
-            <li><span class="no">62</span><span class="name">Chicken Nuggets 12er und Pommes<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">10,50</span></li>
-            <li><span class="no">63</span><span class="name">Pommes</span><span class="eur">4,50</span></li>
+            <li><span class="no">59</span><span class="name">Chicken Nuggets 6er<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">5,50</span></li>
+            <li><span class="no">60</span><span class="name">Chicken Nuggets 6er und Pommes<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">7,50</span></li>
+            <li><span class="no">61</span><span class="name">Chicken Nuggets 12er<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">8,50</span></li>
+            <li><span class="no">62</span><span class="name">Chicken Nuggets 12er und Pommes<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">10,50</span></li>
+            <li><span class="no">63</span><span class="name">Pommes</span><span class="dots" aria-hidden="true"></span><span class="eur">4,50</span></li>
           </ul>
           <h3>Salat</h3>
           <ul class="items">
-            <li><span class="no">68</span><span class="name">Hirtensalat<abbr title="Allergene G">G</abbr><small>Kopfsalat, Tomaten, Gurken, Zwiebeln, Käse, Mais</small></span><span class="eur">6,50</span></li>
-            <li><span class="no">69</span><span class="name">Drehspießsalat<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="eur">7,00</span></li>
-            <li><span class="no">70</span><span class="name">Thunfischsalat<abbr title="Allergene D, G">D,G</abbr></span><span class="eur">6,50</span></li>
-            <li><span class="no">71</span><span class="name">Krautsalat<abbr title="Allergene A, G">A,G</abbr></span><span class="eur">5,00</span></li>
+            <li><span class="no">68</span><span class="name">Hirtensalat<abbr title="Allergene G">G</abbr><small>Kopfsalat, Tomaten, Gurken, Zwiebeln, Käse, Mais</small></span><span class="dots" aria-hidden="true"></span><span class="eur">6,50</span></li>
+            <li><span class="no">69</span><span class="name">Drehspießsalat<abbr title="Zusatzstoffe 2, 3, 9, 10; Allergene A, G, J, K">2,3,9,10 A,G,J,K</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">7,00</span></li>
+            <li><span class="no">70</span><span class="name">Thunfischsalat<abbr title="Allergene D, G">D,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">6,50</span></li>
+            <li><span class="no">71</span><span class="name">Krautsalat<abbr title="Allergene A, G">A,G</abbr></span><span class="dots" aria-hidden="true"></span><span class="eur">5,00</span></li>
           </ul>
         </div>
       </div>
@@ -224,16 +231,16 @@
         <div>
           <h3>Dessert</h3>
           <ul class="items">
-            <li><span class="no">72</span><span class="name">Baklava</span><span class="eur">5,00</span></li>
+            <li><span class="no">72</span><span class="name">Baklava</span><span class="dots" aria-hidden="true"></span><span class="eur">5,00</span></li>
           </ul>
           <h3>Getränke</h3>
           <ul class="items">
-            <li><span class="no"></span><span class="name">Dosen<small>0,33 l</small></span><span class="eur">2,50</span></li>
-            <li><span class="no"></span><span class="name">Wasser<small>0,5 l</small></span><span class="eur">1,50</span></li>
-            <li><span class="no"></span><span class="name">Ayran<abbr title="Allergene G">G</abbr><small>0,25 l</small></span><span class="eur">1,50</span></li>
-            <li><span class="no"></span><span class="name">Bier<small>0,5 l</small></span><span class="eur">2,50</span></li>
-            <li><span class="no"></span><span class="name">Flaschen<small>1 l</small></span><span class="eur">3,50</span></li>
-            <li><span class="no"></span><span class="name">Apfelschorle<small>0,5 l</small></span><span class="eur">2,50</span></li>
+            <li><span class="no"></span><span class="name">Dosen<small>0,33 l</small></span><span class="dots" aria-hidden="true"></span><span class="eur">2,50</span></li>
+            <li><span class="no"></span><span class="name">Wasser<small>0,5 l</small></span><span class="dots" aria-hidden="true"></span><span class="eur">1,50</span></li>
+            <li><span class="no"></span><span class="name">Ayran<abbr title="Allergene G">G</abbr><small>0,25 l</small></span><span class="dots" aria-hidden="true"></span><span class="eur">1,50</span></li>
+            <li><span class="no"></span><span class="name">Bier<small>0,5 l</small></span><span class="dots" aria-hidden="true"></span><span class="eur">2,50</span></li>
+            <li><span class="no"></span><span class="name">Flaschen<small>1 l</small></span><span class="dots" aria-hidden="true"></span><span class="eur">3,50</span></li>
+            <li><span class="no"></span><span class="name">Apfelschorle<small>0,5 l</small></span><span class="dots" aria-hidden="true"></span><span class="eur">2,50</span></li>
           </ul>
         </div>
       </div>
@@ -245,6 +252,7 @@
         <p><b>Allergene:</b> A Weizen, Gluten; B Krebstiere; C Eier; D Fisch; E Erdnüsse; F Sojabohnen; G Milch und Laktose; H Mandeln und Nüsse; I Sellerie; J Senf; K Sesamsamen; L Schwefeldioxid; M Lupinen; N Weichtiere. Alle Preise in Euro.</p>
         </div>
       </details>
+    </div>
     </div>
   </section>
 
@@ -286,6 +294,7 @@
 
 <footer class="foot">
   <div class="container">
+    <figure class="foot__sign-board"><img src="assets/logo/berlin-doener-express.svg" width="1474" height="273" alt="Das Ladenschild: Berlin Döner Express" loading="lazy"></figure>
     <p class="foot__close">Bis gleich, und bring Hunger mit.</p>
     <p class="foot__sign">Dein Team vom Berlin Döner Express</p>
     <div class="foot__legal">
